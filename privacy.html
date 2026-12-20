@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Boatman's Tale | Privacy Policy</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        zinc: {
+                            850: '#1f1f22',
+                            900: '#18181b',
+                            950: '#09090b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #09090b;
+            color: #fafafa;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-zinc-700 selection:text-white flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="w-full z-50 border-b border-white/5 bg-zinc-950/80 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="https://nbgapp.me/index.html" class="text-2xl font-bold tracking-tighter text-white">NBG App</a>
+                </div>
+
+                <div class="hidden md:flex space-x-12">
+                    <a href="https://nbgapp.me/apps.html" class="text-zinc-400 hover:text-white transition text-sm font-medium"
+                        data-i18n="nav_products">Projelerimiz</a>
+                    <a href="https://nbgapp.me/index.html#iletisim" class="text-zinc-400 hover:text-white transition text-sm font-medium"
+                        data-i18n="nav_contact">İletişim</a>
+                </div>
+
+                <div class="flex items-center space-x-6">
+                    <!-- Language Dropdown -->
+                    <div class="relative group" id="lang-dropdown">
+                        <button
+                            class="flex items-center space-x-2 text-sm font-medium text-zinc-400 hover:text-white transition py-2 px-3 rounded-xl bg-white/5 border border-white/10">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 11.37 9.198 15.298 6 19.75M12 18.512L14.706 14" />
+                            </svg>
+                            <span id="current-lang-label">English</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+
+                        <!-- Dropdown Menu -->
+                        <div
+                            class="absolute right-0 mt-2 w-48 bg-zinc-900 border border-white/10 rounded-2xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 overflow-hidden py-1">
+                            <button onclick="setLanguage('tr')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">Türkçe</button>
+                            <button onclick="setLanguage('en')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">English</button>
+                            <button onclick="setLanguage('fr')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">Français</button>
+                            <button onclick="setLanguage('de')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">Deutsch</button>
+                            <button onclick="setLanguage('es')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">Español</button>
+                            <button onclick="setLanguage('it')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">Italiano</button>
+                            <button onclick="setLanguage('pt')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">Português
+                                (BR)</button>
+                            <button onclick="setLanguage('ja')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">日本語</button>
+                            <button onclick="setLanguage('zh')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">简体中文</button>
+                            <button onclick="setLanguage('ko')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">한국어</button>
+                            <button onclick="setLanguage('ru')"
+                                class="w-full text-left px-4 py-2 text-sm text-zinc-400 hover:bg-white/5 hover:text-white transition">Русский</button>
+                        </div>
+                    </div>
+
+                    <a href="mailto:support@nbgapp.me" class="hidden sm:inline-flex px-5 py-2 rounded-full bg-white text-black hover:bg-zinc-200 transition text-sm font-bold ml-4" data-i18n="btn_buy">
+                        Bize Ulaşın
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENT AREA -->
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-20 w-full">
+        <article class="prose prose-invert prose-zinc max-w-none">
+
+            <!-- ENGLISH CONTENT -->
+            <div id="content-en">
+                <h1 class="text-4xl font-bold mb-4 text-white">The Boatman's Tale Privacy Policy</h1>
+                <p class="text-zinc-400 mb-10"><strong>Effective as of: 2026-12-20</strong></p>
+
+                <div class="space-y-8 text-zinc-300 leading-relaxed text-lg">
+                    <p>This privacy policy is applicable to the The Boatman's Tale app (hereinafter referred to as
+                        "Application") for mobile devices, which was developed by nbg.app (hereinafter referred to as
+                        "Service Provider") as a a Freemium service. This service is provided "AS IS".</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">What information does the Application obtain
+                            and how is it used?</h2>
+                        <p>The Application acquires the information you supply when you download and register the
+                            Application. Registration with the Service Provider is not mandatory. However, bear in mind
+                            that you might not be able to utilize some of the features offered by the Application unless
+                            you register with them.</p>
+                        <p class="mt-4">The Service Provider may also use the information you provided them to contact
+                            you from time to time to provide you with important information, required notices and
+                            marketing promotions.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">What information does the Application collect
+                            automatically?</h2>
+                        <p>In addition, the Application may collect certain information automatically, including, but
+                            not limited to, the type of mobile device you use, your mobile devices unique device ID, the
+                            IP address of your mobile device, your mobile operating system, the type of mobile Internet
+                            browsers you use, and information about the way you use the Application.</p>
+                        <p class="mt-4">This may also include your device's advertising identifier (only if you allow tracking), your approximate location, such as country or region, derived from your IP address, app launches and session length, the levels you start, complete or fail, in-app purchases, and crash and performance data.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Does the Application collect precise real
+                            time location information of the device?</h2>
+                        <p>This Application does not gather precise information about the location of your mobile
+                            device.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Does the Application use Artificial
+                            Intelligence (AI) technologies?</h2>
+                        <p>The Application does not use Artificial Intelligence (AI) technologies to process your data
+                            or provide features.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Do third parties see and/or have access to
+                            information obtained by the Application?</h2>
+                        <p>The Application sends data to the third-party services listed below. Some of this data, such as device identifiers, IP address and game events, relates to your individual device and is not only aggregated or anonymous. These services are used to show ads (AdMob), process purchases (RevenueCat), understand how the game is played (GameAnalytics) and measure which ads bring players to the game (Adjust and Facebook). Not every version of the Application uses all of these services. The Service Provider may
+                            share your information with third parties in the ways that are described in this privacy
+                            statement.</p>
+                        <p class="mt-4">Please note that the Application utilizes third-party services that have their
+                            own Privacy Policy about handling data. Below are the links to the Privacy Policy of the
+                            third-party service providers used by the Application:</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Services</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                        <p class="mt-4">The Service Provider may disclose User Provided and Automatically Collected
+                            Information:</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li>as required by law, such as to comply with a subpoena, or similar legal process;</li>
+                            <li>when they believe in good faith that disclosure is necessary to protect their rights,
+                                protect your safety or the safety of others, investigate fraud, or respond to a
+                                government request;</li>
+                            <li>with their trusted services providers who work on their behalf, do not have an
+                                independent use of the information we disclose to them, and have agreed to adhere to the
+                                rules set forth in this privacy statement.</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">What are my opt-out rights?</h2>
+                        <p>You can halt all collection of information by the Application easily by uninstalling the
+                            Application. You may use the standard uninstall processes as may be available as part of
+                            your mobile device or via the mobile application marketplace or network.</p>
+                        <p class="mt-4">If your device settings indicate that you are in the European Economic Area, the United Kingdom or Switzerland, the Application asks for your permission before starting GameAnalytics, Adjust and Facebook. If you decline, they are not started. To change your choice later, delete and reinstall the Application. On iPhone and iPad you can also turn off tracking at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">What is the data retention policy and how can
+                            you manage your information?</h2>
+                        <p>The Service Provider will retain User Provided data for as long as you use the Application
+                            and for a reasonable time thereafter. The Service Provider will retain Automatically
+                            Collected information for up to 24 months and thereafter may store it in aggregate. If you'd
+                            like the Service Provider to delete User Provided Data that you have provided via the
+                            Application, please contact them at <a href="mailto:support@nbgapp.me" class="text-indigo-400 hover:text-indigo-300 transition">support@nbgapp.me</a> and we
+                            will respond in a reasonable time. Please note that some or all of the User Provided Data
+                            may be required in order for the Application to function properly.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">How does the Application address children's
+                            privacy?</h2>
+                        <p>The Service Provider does not use the Application to knowingly solicit data from or market to
+                            children under the age of 13.</p>
+                        <p class="mt-4">The Application does not address anyone under the age of 13. The Service
+                            Provider does not knowingly collect personally identifiable information from children under
+                            13 years of age. In the case the Service Provider discover that a child under 13 has
+                            provided personal information, the Service Provider will immediately delete this from their
+                            servers. If you are a parent or guardian and you are aware that your child has provided us
+                            with personal information, please contact the Service Provider (<a href="mailto:support@nbgapp.me" class="text-indigo-400 hover:text-indigo-300 transition">support@nbgapp.me</a>) so that
+                            they will be able to take the necessary actions.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">How is your information kept secure?</h2>
+                        <p>The Service Provider are concerned about safeguarding the confidentiality of your
+                            information. The Service Provider provide physical, electronic, and procedural safeguards to
+                            protect information we process and maintain. For example, we limit access to this
+                            information to authorized employees and contractors who need to know that information in
+                            order to operate, develop or improve their Application. Please be aware that, although we
+                            endeavor provide reasonable security for information we process and maintain, no security
+                            system can prevent all potential security breaches.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">How will you be informed of changes to this
+                            Privacy Policy?</h2>
+                        <p>This Privacy Policy may be updated from time to time for any reason. The Service Provider
+                            will notify you of any changes to the Privacy Policy by updating this page with the new
+                            Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as
+                            continued use is deemed approval of all changes.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">How do you give your consent?</h2>
+                        <p>By using the Application, you are giving your consent to the Service Provider processing of
+                            your information as set forth in this Privacy Policy now and as amended by us. "Processing,”
+                            means using cookies on a computer/hand held device or using or touching information in any
+                            way, including, but not limited to, collecting, storing, deleting, using, combining and
+                            disclosing information.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">How can you contact us?</h2>
+                        <p>If you have any questions regarding privacy while using the Application, or have questions
+                            about the practices, please contact the Service Provider via email at <a href="mailto:support@nbgapp.me" class="text-indigo-400 hover:text-indigo-300 transition font-medium">support@nbgapp.me</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PORTUGUESE CONTENT -->
+            <div id="content-pt" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">Política de Privacidade do The Boatman's Tale</h1>
+                <p class="text-zinc-400 mb-10"><strong>Data de vigência: 20.12.2026</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>Esta política de privacidade se aplica ao aplicativo The Boatman's Tale (doravante denominado "Aplicativo") para dispositivos móveis, criado pela nbg.app (doravante denominado "Provedor de Serviços") como um serviço Freemium. Este serviço é fornecido "COMO ESTÁ".</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quais informações o Aplicativo obtém e como são usadas?</h2>
+                        <p>O Aplicativo obtém as informações que você fornece ao baixar e registrar o Aplicativo. O registro não é obrigatório. No entanto, lembre-se de que você pode não conseguir utilizar alguns dos recursos oferecidos pelo Aplicativo, a menos que se registre.</p>
+                        <p class="mt-4">O Provedor de Serviços também pode usar as informações fornecidas para entrar em contato com você de tempos em tempos para fornecer informações importantes, avisos necessários e promoções de marketing.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quais informações o Aplicativo coleta automaticamente?</h2>
+                        <p>Além disso, o Aplicativo pode coletar certas informações automaticamente, incluindo, entre outras, o tipo de dispositivo móvel, o ID exclusivo do dispositivo, o endereço IP, o sistema operacional móvel, o tipo de navegador de Internet móvel e informações sobre como você usa o Aplicativo.</p>
+                        <p class="mt-4">Isso também pode incluir o identificador de publicidade do dispositivo (somente se você permitir o rastreamento), sua localização aproximada, como país ou região, obtida a partir do endereço IP, aberturas do aplicativo e duração das sessões, os níveis que você inicia, conclui ou perde, compras no aplicativo e dados de falhas e desempenho.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">O Aplicativo coleta informações de localização precisa em tempo real?</h2>
+                        <p>Este Aplicativo não coleta informações precisas sobre a localização do seu dispositivo móvel.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">O Aplicativo utiliza tecnologias de Inteligência Artificial (IA)?</h2>
+                        <p>O Aplicativo não utiliza tecnologias de Inteligência Artificial (IA) para processar seus dados ou fornecer recursos.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Terceiros têm acesso às informações obtidas pelo Aplicativo?</h2>
+                        <p>O Aplicativo envia dados aos serviços de terceiros listados abaixo. Parte desses dados, como identificadores do dispositivo, endereço IP e eventos do jogo, refere-se ao seu dispositivo individual e não é apenas agregada ou anônima. Esses serviços são usados para exibir anúncios (AdMob), processar compras (RevenueCat), entender como o jogo é jogado (GameAnalytics) e medir quais anúncios trazem jogadores ao jogo (Adjust e Facebook). Nem todas as versões do Aplicativo usam todos esses serviços. O Provedor de Serviços pode compartilhar suas informações com terceiros nas formas descritas nesta declaração de privacidade.</p>
+                        <p class="mt-4">Observe que o Aplicativo utiliza serviços de terceiros que possuem sua própria Política de Privacidade. Abaixo estão os links para as Políticas de Privacidade dos provedores de serviços terceirizados:</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Services</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quais são os meus direitos de exclusão?</h2>
+                        <p>Você pode interromper facilmente toda a coleta de informações pelo Aplicativo desinstalando-o. Você pode usar os processos padrão de desinstalação disponíveis em seu dispositivo móvel ou no mercado de aplicativos.</p>
+                        <p class="mt-4">Se as configurações do seu dispositivo indicarem que você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, o Aplicativo pede sua permissão antes de iniciar o GameAnalytics, o Adjust e o Facebook. Se você recusar, eles não serão iniciados. Para mudar sua escolha depois, exclua e reinstale o Aplicativo. No iPhone e no iPad, você também pode desativar o rastreamento a qualquer momento em Ajustes &gt; Privacidade e Segurança &gt; Rastreamento.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Política de retenção de dados e gerenciamento de informações</h2>
+                        <p>O Provedor de Serviços reterá os dados fornecidos pelo usuário enquanto você usar o Aplicativo e por um tempo razoável após isso. Informações coletadas automaticamente serão retidas por até 24 meses. Se desejar que excluamos seus dados, entre em contato em <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Privacidade Infantil</h2>
+                        <p>O Provedor de Serviços não solicita dados conscientemente de crianças menores de 13 anos. Se descobrirmos que uma criança menor de 13 anos nos forneceu informações pessoais, as excluiremos imediatamente.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Segurança</h2>
+                        <p>Preocupamo-nos com a proteção da confidencialidade de suas informações. Fornecemos salvaguardas físicas, eletrônicas e procedimentais para proteger as informações que processamos e mantemos.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Alterações</h2>
+                        <p>Esta Política de Privacidade pode ser atualizada periodicamente. Recomendamos que você a consulte regularmente para verificar quaisquer alterações.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Consentimento</h2>
+                        <p>Ao usar o Aplicativo, você consente com o processamento de suas informações conforme estabelecido nesta Política de Privacidade.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Contato</h2>
+                        <p>Dúvidas? Entre em contato pelo e-mail <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JAPANESE CONTENT -->
+            <div id="content-ja" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">The Boatman's Tale プライバシーポリシー</h1>
+                <p class="text-zinc-400 mb-10"><strong>効力発生日: 2026-12-20</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>このプライバシーポリシーは、nbg.app（以下「サービスプロバイダー」）がフリーミアムサービスとして作成したモバイルデバイス用アプリ「The Boatman's Tale」（以下「本アプリケーション」）に適用されます。本サービスは「現状有姿」で提供されます。</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">本アプリケーションはどのような情報を取得し、どのように使用されますか？</h2>
+                        <p>本アプリケーションは、お客様が本アプリケーションをダウンロードおよび登録する際に提供される情報を取得します。サービスプロバイダーへの登録は必須ではありません。ただし、登録しない場合、本アプリケーションが提供する機能の一部を利用できない場合があります。</p>
+                        <p class="mt-4">サービスプロバイダーは、重要な情報、必要な通知、およびマーケティングプロモーションを提供するために、提供された情報を使用して定期的にお客様に連絡する場合があります。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">本アプリケーションはどのような情報を自動的に収集しますか？</h2>
+                        <p>さらに、本アプリケーションは、使用しているモバイルデバイスの種類、モバイルデバイスの一意のデバイスID、モバイルデバイスのIPアドレス、モバイルオペレーティングシステム、使用しているモバイルインターネットブラウザの種類、および本アプリケーションの使用状況に関する情報など、特定の情報を自動的に収集する場合があります。</p>
+                        <p class="mt-4">これには、デバイスの広告識別子（トラッキングを許可した場合のみ）、IPアドレスから推定される国や地域などのおおよその位置情報、アプリの起動とセッションの長さ、開始・クリア・失敗したレベル、アプリ内購入、クラッシュおよびパフォーマンスデータが含まれる場合があります。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">本アプリケーションはデバイスの正確なリアルタイム位置情報を収集しますか？</h2>
+                        <p>本アプリケーションは、モバイルデバイスの位置に関する正確な情報を収集しません。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">本アプリケーションは人工知能（AI）技術を使用していますか？</h2>
+                        <p>本アプリケーションは、データを処理したり機能を提供したりするために人工知能（AI）技術を使用していません。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">第三者は本アプリケーションが取得した情報を閲覧し、アクセスできますか？</h2>
+                        <p>本アプリケーションは、以下に記載する第三者サービスにデータを送信します。デバイス識別子、IPアドレス、ゲーム内イベントなど、一部のデータは個々のデバイスに関するものであり、集約または匿名化されたデータに限られません。これらのサービスは、広告の表示（AdMob）、購入の処理（RevenueCat）、ゲームの遊ばれ方の把握（GameAnalytics）、およびどの広告がプレイヤーの獲得につながったかの測定（AdjustおよびFacebook）に使用されます。本アプリケーションのすべてのバージョンがこれらすべてのサービスを使用するわけではありません。サービスプロバイダーは、このプライバシーに関する声明に記載されている方法で、お客様の情報を第三者と共有する場合があります。</p>
+                        <p class="mt-4">なお、本アプリケーションは、データの取り扱いに関する独自のプライバシーポリシーを持つ第三者サービスを利用しています。以下は、本アプリケーションが使用する第三者サービスプロバイダーのプライバシーポリシーへのリンクです。</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Services</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">オプトアウト権について</h2>
+                        <p>本アプリケーションをアンインストールすることで、本アプリケーションによるすべての情報収集を簡単に停止できます。モバイルデバイスの一部として、またはモバイルアプリケーションマーケットプレイス経由で利用可能な標準的なアンインストールプロセスを使用できます。</p>
+                        <p class="mt-4">デバイスの設定から欧州経済領域、英国、またはスイスにいると判断される場合、本アプリケーションはGameAnalytics、Adjust、Facebookを開始する前に許可を求めます。拒否した場合、これらは開始されません。後から選択を変更するには、本アプリケーションを削除して再インストールしてください。iPhoneおよびiPadでは、「設定」&gt;「プライバシーとセキュリティ」&gt;「トラッキング」でいつでもトラッキングをオフにできます。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">データ保持ポリシーと情報の管理</h2>
+                        <p>サービスプロバイダーは、お客様が本アプリケーションを使用している間、およびその後合理的な期間、ユーザー提供データを保持します。自動的に収集された情報は最大24ヶ月間保持されます。データの削除をご希望の場合は、<a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>までご連絡ください。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">子供のプライバシー</h2>
+                        <p>サービスプロバイダーは、13歳未満の子供から意図的にデータを求めたり、マーケティングを行ったりすることはありません。13歳未満の子供が個人情報を提供したことが判明した場合、直ちにサーバーから削除します。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">セキュリティ</h2>
+                        <p>お客様の情報の機密性を保護するため、物理的、電子的、および手続き的な保護手段を提供しています。合理的なセキュリティの提供に努めていますが、完璧なセキュリティシステムは存在しないことをご了承ください。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">変更</h2>
+                        <p>このプライバシーポリシーは、随時更新される場合があります。最新の内容については、定期的にこのページをご確認ください。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">同意</h2>
+                        <p>本アプリケーションを使用することにより、このプライバシーポリシーに記載されている情報の処理に同意したものとみなされます。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">お問い合わせ</h2>
+                        <p>ご不明な点がございましたら、<a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>までお問い合わせください。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHINESE CONTENT -->
+            <div id="content-zh" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">The Boatman's Tale 隐私政策</h1>
+                <p class="text-zinc-400 mb-10"><strong>生效日期：2026-12-20</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>本隐私政策适用于由 nbg.app（以下简称“服务提供商”）作为免费增值服务开发的移动设备应用 The Boatman's Tale（以下简称“应用”）。本服务按“原样”提供。</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">应用获取哪些信息以及如何使用？</h2>
+                        <p>应用会在您下载并注册应用时获取您提供的信息。在服务提供商处注册并非强制性要求。但是，请记住，除非您注册，否则您可能无法使用应用提供的某些功能。</p>
+                        <p class="mt-4">服务提供商还可能不时使用您提供的信息与您联系，以向您提供重要信息、所需通知和营销促销。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">应用会自动收集哪些信息？</h2>
+                        <p>此外，应用可能会自动收集某些信息，包括但不限于您使用的移动设备类型、移动设备的唯一设备 ID、移动设备的 IP 地址、移动操作系统、您使用的移动互联网浏览器类型以及有关您使用应用方式的信息。</p>
+                        <p class="mt-4">这还可能包括您设备的广告标识符（仅在您允许跟踪时）、根据 IP 地址推断的大致位置（例如国家或地区）、应用启动次数和会话时长、您开始、完成或失败的关卡、应用内购买，以及崩溃和性能数据。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">应用是否收集设备的精确实时位置信息？</h2>
+                        <p>本应用不会收集有关您移动设备位置的精确信息。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">应用是否使用人工智能 (AI) 技术？</h2>
+                        <p>应用不使用人工智能 (AI) 技术来处理您的数据或提供功能。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">第三方是否可以看到和/或访问应用获取的信息？</h2>
+                        <p>应用会向下列第三方服务发送数据。其中部分数据（例如设备标识符、IP 地址和游戏事件）与您的具体设备相关，并非仅为汇总或匿名数据。这些服务用于展示广告 (AdMob)、处理购买 (RevenueCat)、了解游戏的游玩情况 (GameAnalytics)，以及衡量哪些广告为游戏带来玩家（Adjust 和 Facebook）。并非应用的每个版本都会使用所有这些服务。服务提供商可能会按照本隐私声明中描述的方式与第三方共享您的信息。</p>
+                        <p class="mt-4">请注意，应用使用了拥有各自隐私政策的第三方服务。以下是应用使用的第三方服务提供商的隐私政策链接：</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play 服务</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">我的退出权利是什么？</h2>
+                        <p>通过卸载应用，您可以轻松停止应用的所有信息收集。您可以使用移动设备自带的或通过移动应用市场或网络的标准卸载过程。</p>
+                        <p class="mt-4">如果您的设备设置表明您位于欧洲经济区、英国或瑞士，应用会在启动 GameAnalytics、Adjust 和 Facebook 之前征求您的许可。如果您拒绝，这些服务不会启动。如需日后更改选择，请删除并重新安装应用。在 iPhone 和 iPad 上，您还可以随时在“设置”&gt;“隐私与安全性”&gt;“跟踪”中关闭跟踪。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">数据保留政策和信息管理</h2>
+                        <p>服务提供商将在您使用应用期间以及之后的合理时间内保留用户提供的数据。自动收集的信息将保留长达 24 个月。如果您希望删除数据，请通过 <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a> 联系我们。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">儿童隐私</h2>
+                        <p>服务提供商不会故意向 13 岁以下儿童索取数据或进行营销。如果我们发现 13 岁以下儿童提供了个人信息，我们将立即从服务器中删除。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">安全保障</h2>
+                        <p>我们关心保护您信息的机密性。我们提供物理、电子和程序保障措施来保护我们处理和维护的信息。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">变更</h2>
+                        <p>本隐私政策可能会不时更新。建议您定期查阅本隐私政策以了解任何变更。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">同意</h2>
+                        <p>通过使用应用，即表示您同意按照本隐私政策处理您的信息。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">联系我们</h2>
+                        <p>如有疑问，请通过 <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a> 联系我们。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KOREAN CONTENT -->
+            <div id="content-ko" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">The Boatman's Tale 개인정보 처리방침</h1>
+                <p class="text-zinc-400 mb-10"><strong>시행일: 2026-12-20</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>본 개인정보 처리방침은 nbg.app(이하 "서비스 제공자")이 프리미엄(Freemium) 서비스로 개발한 모바일 기기용 The Boatman's Tale 애플리케이션(이하 "애플리케이션")에 적용됩니다. 본 서비스는 "있는 그대로" 제공됩니다。</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">애플리케이션은 어떤 정보를 수집하고 어떻게 사용합니까?</h2>
+                        <p>애플리케이션은 귀하가 애플리케이션을 다운로드하고 등록할 때 제공하는 정보를 수집합니다. 서비스 제공자에 대한 등록은 의무 사항이 아닙니다。 그러나 등록하지 않으면 애플리케이션에서 제공하는 일부 기능을 사용하지 못할 수도 있습니다。</p>
+                        <p class="mt-4">서비스 제공자는 또한 귀하가 제공한 정보를 사용하여 수시로 귀하에게 중요한 정보, 필수 통지 및 마케팅 프로모션을 제공하기 위해 연락할 수 있습니다。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">애플리케이션은 어떤 정보를 자동으로 수집합니까?</h2>
+                        <p>또한 애플리케이션은 사용하는 모바일 기기 유형, 모바일 기기 고유 ID, 모바일 기기 IP 주소, 모바일 운영 체제, 사용하는 모바일 인터넷 브라우저 유형 및 애플리케이션 사용 방식에 대한 정보를 포함하되 이에 국한되지 않는 특정 정보를 자동으로 수집할 수 있습니다。</p>
+                        <p class="mt-4">여기에는 기기의 광고 식별자(추적을 허용한 경우에만), IP 주소로 추정한 국가 또는 지역 등의 대략적인 위치, 앱 실행 및 세션 시간, 시작·완료·실패한 레벨, 앱 내 구매, 충돌 및 성능 데이터도 포함될 수 있습니다.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">애플리케이션은 기기의 정확한 실시간 위치 정보를 수집합니까?</h2>
+                        <p>본 애플리케이션은 귀하의 모바일 기기 위치에 대한 정확한 정보를 수집하지 않습니다。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">애플리케이션은 인공지능(AI) 기술을 사용합니까?</h2>
+                        <p>애플리케이션은 귀하의 데이터를 처리하거나 기능을 제공하기 위해 인공지능(AI) 기술을 사용하지 않습니다。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">제3자가 애플리케이션에서 얻은 정보를 보고 액세스할 수 있습니까?</h2>
+                        <p>애플리케이션은 아래에 나열된 제3자 서비스로 데이터를 전송합니다. 기기 식별자, IP 주소, 게임 이벤트와 같은 일부 데이터는 개별 기기와 관련된 것이며, 집계되거나 익명화된 데이터에만 한정되지 않습니다. 이러한 서비스는 광고 표시(AdMob), 구매 처리(RevenueCat), 게임 이용 방식 파악(GameAnalytics), 어떤 광고가 플레이어를 유입시키는지 측정(Adjust 및 Facebook)하는 데 사용됩니다. 애플리케이션의 모든 버전이 이 서비스를 모두 사용하는 것은 아닙니다. 서비스 제공자는 본 개인정보 처리방침에 설명된 방식으로 귀하의 정보를 제3자와 공유할 수 있습니다。</p>
+                        <p class="mt-4">본 애플리케이션은 데이터 처리에 관한 자체 개인정보 처리방침을 보유한 제3자 서비스를 이용합니다。 다음은 애플리케이션에서 사용하는 제3자 서비스 제공자의 개인정보 처리방침 링크입니다。</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play 서비스</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">귀하의 거부(Opt-out) 권리는 무엇입니까?</h2>
+                        <p>애플리케이션을 삭제하면 애플리케이션에 의한 모든 정보 수집을 쉽게 중단할 수 있습니다。 모바일 기기의 일부로 제공되는 표준 삭제 프로세스나 모바일 애플리케이션 마켓플레이스 또는 네트워크를 이용할 수 있습니다。</p>
+                        <p class="mt-4">기기 설정상 유럽 경제 지역, 영국 또는 스위스에 있는 것으로 확인되면 애플리케이션은 GameAnalytics, Adjust, Facebook을 시작하기 전에 귀하의 허락을 요청합니다. 거부하면 해당 서비스는 시작되지 않습니다. 나중에 선택을 변경하려면 애플리케이션을 삭제한 후 다시 설치하십시오. iPhone 및 iPad에서는 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 언제든지 추적을 끌 수 있습니다.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">데이터 보존 정책 및 정보 관리</h2>
+                        <p>서비스 제공자는 귀하가 애플리케이션을 사용하는 동안 그리고 그 이후 합리적인 기간 동안 사용자가 제공한 데이터를 유지합니다。 자동으로 수집된 정보는 최대 24개월 동안 보관됩니다。 데이터 삭제를 원하시면 <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>로 문의해 주세요。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">아동 개인정보 보호</h2>
+                        <p>서비스 제공자는 13세 미만의 아동으로부터 의도적으로 데이터를 수집하거나 마케팅하지 않습니다。 13세 미만 아동이 개인정보를 제공한 것을 발견하면 즉시 서버에서 삭제합니다。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">보안</h2>
+                        <p>당사는 귀하의 정보 기밀성을 보호하기 위해 최선을 다하고 있습니다。 당사가 처리하고 유지하는 정보를 보호하기 위해 물리적, 전자적, 절차적 보안책을 제공합니다。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">변경 사항</h2>
+                        <p>본 개인정보 처리방침은 수시로 업데이트될 수 있습니다。 변경 사항이 있는지 이 페이지를 정기적으로 확인하시기 바랍니다。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">동의</h2>
+                        <p>애플리케이션을 사용함으로써 본 개인정보 처리방침에 명시된 정보 처리에 동의하게 됩니다。</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">문의하기</h2>
+                        <p>문의 사항이 있으시면 <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>로 보내주시기 바랍니다。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RUSSIAN CONTENT -->
+            <div id="content-ru" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">Политика конфиденциальности The Boatman's Tale</h1>
+                <p class="text-zinc-400 mb-10"><strong>Вступает в силу с: 20.12.2026</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>Настоящая политика конфиденциальности применима к приложению The Boatman's Tale (далее «Приложение») для мобильных устройств, созданному nbg.app (далее «Поставщик услуг») как сервис Freemium. Данная услуга предоставляется «КАК ЕСТЬ».</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Какую информацию получает Приложение и как она используется?</h2>
+                        <p>Приложение получает информацию, которую вы предоставляете при загрузке и регистрации Приложения. Регистрация у Поставщика услуг не является обязательной. Однако имейте в виду, что вы не сможете использовать некоторые функции, предлагаемые Приложением, если не зарегистрируетесь.</p>
+                        <p class="mt-4">Поставщик услуг также может использовать предоставленную вами информацию, чтобы время от времени связываться с вами для предоставления важной информации, необходимых уведомлений и маркетинговых акций.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4"> Какую информацию Приложение собирает автоматически?</h2>
+                        <p>Кроме того, Приложение может автоматически собирать определенную информацию, включая, помимо прочего, тип используемого вами мобильного устройства, уникальный идентификатор вашего мобильного устройства, IP-адрес вашего мобильного устройства, вашу мобильную операционную систему, тип используемых вами мобильных интернет-браузеров и информацию о том, как вы используете Приложение.</p>
+                        <p class="mt-4">Сюда также могут входить рекламный идентификатор устройства (только если вы разрешили отслеживание), приблизительное местоположение, например страна или регион, определяемое по IP-адресу, запуски приложения и длительность сеансов, уровни, которые вы начали, прошли или проиграли, встроенные покупки, а также данные о сбоях и производительности.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Собирает ли Приложение точную информацию о местоположении устройства в реальном времени?</h2>
+                        <p>Это Приложение не собирает точную информацию о местоположении вашего мобильного устройства.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Использует ли Приложение технологии искусственного интеллекта (ИИ)?</h2>
+                        <p>Приложение не использует технологии искусственного интеллекта (ИИ) для обработки ваших данных или предоставления функций.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Видят ли третьи лица информацию, полученную Приложением, и имеют ли они к ней доступ?</h2>
+                        <p>Приложение отправляет данные сторонним сервисам, перечисленным ниже. Часть этих данных, например идентификаторы устройства, IP-адрес и игровые события, относится к вашему конкретному устройству и не является только агрегированной или анонимной. Эти сервисы используются для показа рекламы (AdMob), обработки покупок (RevenueCat), анализа того, как играют в игру (GameAnalytics), и оценки того, какая реклама приводит игроков (Adjust и Facebook). Не каждая версия Приложения использует все эти сервисы. Поставщик услуг может передавать вашу информацию третьим лицам способами, описанными в данном заявлении о конфиденциальности.</p>
+                        <p class="mt-4">Обратите внимание, что Приложение использует сторонние сервисы, которые имеют свою собственную Политику конфиденциальности в отношении обработки данных. Ниже приведены ссылки на Политику конфиденциальности сторонних поставщиков услуг, используемых Приложением:</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Services</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Каковы мои права на отказ?</h2>
+                        <p>Вы можете легко прекратить любой сбор информации Приложением, удалив его. Вы можете использовать стандартные процессы удаления, доступные на вашем мобильном устройстве или через маркетплейс мобильных приложений.</p>
+                        <p class="mt-4">Если настройки вашего устройства указывают на то, что вы находитесь в Европейской экономической зоне, Великобритании или Швейцарии, Приложение запрашивает ваше разрешение перед запуском GameAnalytics, Adjust и Facebook. Если вы откажетесь, они не будут запущены. Чтобы изменить свой выбор позже, удалите и заново установите Приложение. На iPhone и iPad вы также можете в любой момент отключить отслеживание в разделе «Настройки» &gt; «Конфиденциальность и безопасность» &gt; «Трекинг».</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Политика хранения данных и управление вашей информацией</h2>
+                        <p>Поставщик услуг будет хранить данные, предоставленные пользователем, до тех пор, пока вы используете Приложение, и в течение разумного времени после этого. Автоматически собранная информация будет храниться до 24 месяцев. Если вы хотите, чтобы мы удалили данные, свяжитесь с нами по адресу <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Конфиденциальность детей</h2>
+                        <p>Поставщик услуг не использует Приложение для преднамеренного запроса данных у детей в возрасте до 13 лет или для маркетинга среди них. Если мы обнаружим, что ребенок до 13 лет предоставил личную информацию, мы немедленно удалим ее.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Безопасность</h2>
+                        <p>Мы заботимся о защите конфиденциальности вашей информации. Мы обеспечиваем физические, электронные и процедурные меры предосторожности для защиты информации, которую мы обрабатываем и храним.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Изменения</h2>
+                        <p>Настоящая Политика конфиденциальности может время от времени обновляться. Рекомендуется регулярно просматривать её на предмет изменений.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Согласие</h2>
+                        <p>Используя Приложение, вы даете согласие на обработку вашей информации в соответствии с настоящей Политикой конфиденциальности.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Контакты</h2>
+                        <p>Если у вас есть вопросы, пишите на <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FRENCH CONTENT -->
+            <div id="content-fr" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">Politique de Confidentialité de The Boatman's Tale</h1>
+                <p class="text-zinc-400 mb-10"><strong>Date d'effet : 2026-12-20</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>Cette politique de confidentialité s'applique à l'application The Boatman's Tale (ci-après dénommée "Application") pour appareils mobiles, créée par nbg.app (ci-après dénommé "Fournisseur de Services") en tant que service Freemium. Ce service est fourni "EN L'ÉTAT".</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quelles informations l'Application obtient-elle et comment sont-elles utilisées ?</h2>
+                        <p>L'Application recueille les informations que vous fournissez lorsque vous téléchargez et enregistrez l'Application. L'enregistrement n'est pas obligatoire. Cependant, gardez à l'esprit qu'il se peut que vous ne puissiez pas utiliser certaines fonctionnalités proposées par l'Application si vous ne vous inscrivez pas.</p>
+                        <p class="mt-4">Le Fournisseur de Services peut également utiliser les informations fournies pour vous contacter occasionnellement afin de vous transmettre des informations importantes, des avis requis et des promotions marketing.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quelles informations l'Application collecte-t-elle automatiquement ?</h2>
+                        <p>L'Application peut collecter automatiquement certaines informations, notamment le type d'appareil, l'ID unique de l'appareil, l'adresse IP, le système d'exploitation, le type de navigateur et des informations sur la façon dont vous utilisez l'Application.</p>
+                        <p class="mt-4">Cela peut également inclure l'identifiant publicitaire de votre appareil (uniquement si vous autorisez le suivi), votre localisation approximative, comme le pays ou la région, déduite de votre adresse IP, les lancements de l'application et la durée des sessions, les niveaux que vous commencez, terminez ou échouez, les achats intégrés, ainsi que les données de plantage et de performance.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">L'Application collecte-t-elle des informations de localisation précise en temps réel ?</h2>
+                        <p>Cette Application ne recueille pas d'informations précises sur l'emplacement de votre appareil mobile.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">L'Application utilise-t-elle des technologies d'Intelligence Artificielle (IA) ?</h2>
+                        <p>L'Application n'utilise pas de technologies d'Intelligence Artificielle (IA) pour traiter vos données ou fournir des fonctionnalités.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Des tiers ont-ils accès aux informations obtenues par l'Application ?</h2>
+                        <p>L'Application envoie des données aux services tiers énumérés ci-dessous. Certaines de ces données, comme les identifiants de l'appareil, l'adresse IP et les événements de jeu, concernent votre appareil en particulier et ne sont pas uniquement agrégées ou anonymes. Ces services servent à afficher des publicités (AdMob), à traiter les achats (RevenueCat), à comprendre comment le jeu est joué (GameAnalytics) et à mesurer quelles publicités amènent des joueurs (Adjust et Facebook). Toutes les versions de l'Application n'utilisent pas l'ensemble de ces services. Le Fournisseur de Services peut partager vos informations avec des tiers de la manière décrite dans cette déclaration de confidentialité.</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Services</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quels sont mes droits de retrait ?</h2>
+                        <p>Vous pouvez facilement arrêter toute collecte d'informations par l'Application en la désinstallant. Vous pouvez utiliser les procédures de désinstallation standard disponibles sur votre appareil mobile ou via la place de marché ou le réseau d'applications mobiles.</p>
+                        <p class="mt-4">Si les réglages de votre appareil indiquent que vous vous trouvez dans l'Espace économique européen, au Royaume-Uni ou en Suisse, l'Application demande votre autorisation avant de démarrer GameAnalytics, Adjust et Facebook. Si vous refusez, ils ne sont pas démarrés. Pour modifier votre choix plus tard, supprimez puis réinstallez l'Application. Sur iPhone et iPad, vous pouvez aussi désactiver le suivi à tout moment dans Réglages &gt; Confidentialité et sécurité &gt; Suivi.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quelle est la politique de conservation des données et comment gérer vos informations ?</h2>
+                        <p>Le Fournisseur de Services conservera les données fournies par l'utilisateur aussi longtemps que vous utiliserez l'Application, puis pendant une durée raisonnable. Les informations collectées automatiquement seront conservées pendant une durée maximale de 24 mois. Si vous souhaitez la suppression de vos données, contactez-nous à l'adresse <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Comment l'Application traite-t-elle la confidentialité des enfants ?</h2>
+                        <p>Le Fournisseur de Services n'utilise pas l'Application pour solliciter sciemment des données auprès d'enfants de moins de 13 ans ni pour leur adresser du marketing. S'il découvre qu'un enfant de moins de 13 ans a fourni des informations personnelles, il les supprimera immédiatement de ses serveurs.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Sécurité</h2>
+                        <p>Nous nous soucions de protéger la confidentialité de vos informations. Nous fournissons des garanties physiques, électroniques et procédurales afin de protéger les informations que nous traitons et conservons.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Modifications</h2>
+                        <p>Cette Politique de Confidentialité peut être mise à jour de temps à autre. Il vous est conseillé de la consulter régulièrement afin de prendre connaissance d'éventuelles modifications.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Consentement</h2>
+                        <p>En utilisant l'Application, vous consentez au traitement de vos informations tel qu'énoncé dans cette Politique de Confidentialité.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Contact</h2>
+                        <p>Des questions ? Contactez-nous à <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GERMAN CONTENT -->
+            <div id="content-de" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">Datenschutzerklärung für The Boatman's Tale</h1>
+                <p class="text-zinc-400 mb-10"><strong>Gültig ab: 20.12.2026</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>Diese Datenschutzerklärung gilt für die App The Boatman's Tale (im Folgenden als "Anwendung" bezeichnet) für mobile Geräte, die von nbg.app (im Folgenden als "Dienstanbieter" bezeichnet) als Freemium-Dienst erstellt wurde. Dieser Dienst wird "WIE BESEHEN" bereitgestellt.</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Welche Informationen erhält die Anwendung und wie werden sie verwendet?</h2>
+                        <p>Die Anwendung erfasst die Informationen, die Sie beim Herunterladen und Registrieren der Anwendung angeben. Eine Registrierung beim Dienstanbieter ist nicht zwingend erforderlich. Beachten Sie jedoch, dass Sie möglicherweise einige der von der Anwendung angebotenen Funktionen nicht nutzen können, wenn Sie sich nicht registrieren.</p>
+                        <p class="mt-4">Der Dienstanbieter kann die von Ihnen bereitgestellten Informationen auch verwenden, um Sie von Zeit zu Zeit zu kontaktieren, um Ihnen wichtige Informationen, erforderliche Mitteilungen und Marketingaktionen zuzusenden.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Welche Informationen sammelt die Anwendung automatisch?</h2>
+                        <p>Darüber hinaus kann die Anwendung automatisch bestimmte Informationen erfassen, einschließlich, aber nicht beschränkt auf den Typ des von Ihnen verwendeten mobilen Geräts, die eindeutige Geräte-ID Ihres mobilen Geräts, die IP-Adresse Ihres mobilen Geräts, Ihr mobiles Betriebssystem, den Typ der von Ihnen verwendeten mobilen Internetbrowser und Informationen über die Art und Weise, wie Sie die Anwendung nutzen.</p>
+                        <p class="mt-4">Dazu können auch die Werbe-ID Ihres Geräts (nur wenn Sie Tracking erlauben), Ihr ungefährer Standort, etwa Land oder Region, abgeleitet aus Ihrer IP-Adresse, App-Starts und Sitzungsdauer, die Level, die Sie beginnen, abschließen oder nicht schaffen, In-App-Käufe sowie Absturz- und Leistungsdaten gehören.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Sammelt die Anwendung präzise Echtzeit-Standortinformationen des Geräts?</h2>
+                        <p>Diese Anwendung sammelt keine präzisen Informationen über den Standort Ihres mobilen Geräts.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Verwendet die Anwendung Technologien der künstlichen Intelligenz (KI)?</h2>
+                        <p>Die Anwendung verwendet keine Technologien der künstlichen Intelligenz (KI), um Ihre Daten zu verarbeiten oder Funktionen bereitzustellen.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Haben Dritte Einblick und/oder Zugriff auf die von der Anwendung erhaltenen Informationen?</h2>
+                        <p>Die Anwendung sendet Daten an die unten aufgeführten Drittanbieterdienste. Ein Teil dieser Daten, etwa Gerätekennungen, IP-Adresse und Spielereignisse, bezieht sich auf Ihr einzelnes Gerät und ist nicht nur aggregiert oder anonym. Diese Dienste werden verwendet, um Werbung anzuzeigen (AdMob), Käufe abzuwickeln (RevenueCat), zu verstehen, wie das Spiel gespielt wird (GameAnalytics), und zu messen, welche Anzeigen Spieler zum Spiel bringen (Adjust und Facebook). Nicht jede Version der Anwendung verwendet alle diese Dienste. Der Dienstanbieter kann Ihre Informationen auf die in dieser Datenschutzerklärung beschriebene Weise an Dritte weitergeben.</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Services</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Was sind meine Opt-out-Rechte?</h2>
+                        <p>Sie können die gesamte Erfassung von Informationen durch die Anwendung einfach stoppen, indem Sie die Anwendung deinstallieren. Sie können die Standard-Deinstallationsprozesse verwenden, die als Teil Ihres mobilen Geräts oder über den Marketplace für mobile Anwendungen verfügbar sind.</p>
+                        <p class="mt-4">Wenn die Einstellungen Ihres Geräts darauf hindeuten, dass Sie sich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in der Schweiz befinden, bittet die Anwendung um Ihre Erlaubnis, bevor GameAnalytics, Adjust und Facebook gestartet werden. Wenn Sie ablehnen, werden sie nicht gestartet. Um Ihre Wahl später zu ändern, löschen Sie die Anwendung und installieren Sie sie neu. Auf iPhone und iPad können Sie das Tracking außerdem jederzeit unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Tracking deaktivieren.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Datenspeicherung und Verwaltung Ihrer Informationen</h2>
+                        <p>Der Dienstanbieter wird vom Benutzer bereitgestellte Daten so lange aufbewahren, wie Sie die Anwendung nutzen, und für eine angemessene Zeit danach. Automatisch erfasste Informationen werden bis zu 24 Monate lang aufbewahrt. Wenn Sie eine Löschung wünschen, kontaktieren Sie uns unter <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Datenschutz für Kinder</h2>
+                        <p>Der Dienstanbieter fordert nicht wissentlich Daten von Kindern unter 13 Jahren an. Wenn festgestellt wird, dass ein Kind unter 13 Jahren personenbezogene Daten bereitgestellt hat, werden diese sofort von unseren Servern gelöscht.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Sicherheit</h2>
+                        <p>Wir bemühen uns um den Schutz der Vertraulichkeit Ihrer Informationen. Wir bieten physische, elektronische und verfahrenstechnische Sicherheitsvorkehrungen zum Schutz der von uns verarbeiteten Daten.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Änderungen</h2>
+                        <p>Diese Datenschutzerklärung kann von Zeit zu Zeit aktualisiert werden. Wir empfehlen Ihnen, sie regelmäßig auf Änderungen zu überprüfen.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Einwilligung</h2>
+                        <p>Durch die Nutzung der Anwendung erklären Sie sich mit der Verarbeitung Ihrer Informationen gemäß dieser Datenschutzerklärung einverstanden.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Kontakt</h2>
+                        <p>Fragen? Kontaktieren Sie uns unter <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SPANISH CONTENT -->
+            <div id="content-es" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">Política de Privacidad de The Boatman's Tale</h1>
+                <p class="text-zinc-400 mb-10"><strong>Fecha de vigencia: 20.12.2026</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>Esta política de privacidad es aplicable a la aplicación The Boatman's Tale (en adelante, la "Aplicación") para dispositivos móviles, creada por nbg.app (en adelante, el "Proveedor de Servicios") como un servicio Freemium.</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Recopilación de información</h2>
+                        <p>La Aplicación obtiene la información que usted proporciona cuando descarga y registra la Aplicación. El registro no es obligatorio.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Recopilación automática</h2>
+                        <p>La Aplicación puede recopilar cierta información automáticamente, como el tipo de dispositivo, ID único, dirección IP y sistema operativo.</p>
+                        <p class="mt-4">Esto también puede incluir el identificador de publicidad de su dispositivo (solo si permite el rastreo), su ubicación aproximada, como el país o la región, obtenida a partir de la dirección IP, los inicios de la aplicación y la duración de las sesiones, los niveles que empieza, completa o no supera, las compras dentro de la aplicación y los datos de fallos y rendimiento.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Servicios de terceros</h2>
+                        <p>La Aplicación envía datos a los servicios de terceros que se indican a continuación, que tienen sus propias políticas de privacidad. Algunos de estos datos, como los identificadores del dispositivo, la dirección IP y los eventos del juego, se refieren a su dispositivo concreto y no son únicamente agregados o anónimos. Estos servicios se utilizan para mostrar anuncios (AdMob), procesar compras (RevenueCat), entender cómo se juega (GameAnalytics) y medir qué anuncios atraen jugadores (Adjust y Facebook). No todas las versiones de la Aplicación utilizan todos estos servicios.</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Services</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                        <p class="mt-4">Si los ajustes de su dispositivo indican que se encuentra en el Espacio Económico Europeo, el Reino Unido o Suiza, la Aplicación le pide permiso antes de iniciar GameAnalytics, Adjust y Facebook. Si lo rechaza, no se inician. Para cambiar su elección más adelante, elimine la Aplicación y vuelva a instalarla. En iPhone y iPad también puede desactivar el rastreo en cualquier momento en Ajustes &gt; Privacidad y seguridad &gt; Rastreo.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Seguridad</h2>
+                        <p>Nos preocupamos por proteger la confidencialidad de su información y proporcionamos salvaguardas físicas, electrónicas y de procedimiento.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Contacto</h2>
+                        <p>Si tiene preguntas sobre la privacidad, contáctenos en <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITALIAN CONTENT -->
+            <div id="content-it" class="hidden text-zinc-300">
+                <h1 class="text-4xl font-bold mb-4 text-white">Informativa sulla Privacy di The Boatman's Tale</h1>
+                <p class="text-zinc-400 mb-10"><strong>In vigore dal: 20.12.2026</strong></p>
+                <div class="space-y-8 leading-relaxed text-lg">
+                    <p>Questa informativa sulla privacy si applica all'applicazione The Boatman's Tale (di seguito denominata "Applicazione") per dispositivi mobili, sviluppata da nbg.app (di seguito denominata "Fornitore di Servizi") come servizio Freemium. Questo servizio viene fornito "COSÌ COM'È".</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quali informazioni ottiene l'Applicazione e come vengono utilizzate?</h2>
+                        <p>L'Applicazione acquisisce le informazioni fornite al momento del download e della registrazione dell'Applicazione. La registrazione presso il Fornitore di Servizi non è obbligatoria. Tuttavia, tenere presente che potrebbe non essere possibile utilizzare alcune delle funzioni offerte dall'Applicazione a meno che non ci si registri.</p>
+                        <p class="mt-4">Il Fornitore di Servizi può anche utilizzare le informazioni fornite per contattarvi di tanto in tanto per fornirvi informazioni importanti, avvisi richiesti e promozioni di marketing.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quali informazioni raccoglie l'Applicazione automaticamente?</h2>
+                        <p>Inoltre, l'Applicazione può raccogliere alcune informazioni automaticamente, tra cui, a titolo esemplificativo, il tipo di dispositivo mobile utilizzato, l'ID univoco del dispositivo mobile, l'indirizzo IP del dispositivo mobile, il sistema operativo mobile, il tipo di browser Internet mobile utilizzato e informazioni sul modo in cui si utilizza l'Applicazione.</p>
+                        <p class="mt-4">Ciò può includere anche l'identificatore pubblicitario del dispositivo (solo se si consente il tracciamento), la posizione approssimativa, come il Paese o la regione, ricavata dall'indirizzo IP, gli avvii dell'app e la durata delle sessioni, i livelli iniziati, completati o falliti, gli acquisti in-app e i dati su arresti anomali e prestazioni.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">L'Applicazione raccoglie informazioni precise sulla posizione in tempo reale del dispositivo?</h2>
+                        <p>Questa Applicazione non raccoglie informazioni precise sulla posizione del dispositivo mobile.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">L'Applicazione utilizza tecnologie di Intelligenza Artificial (IA)?</h2>
+                        <p>L'Applicazione non utilizza tecnologie di Intelligenza Artificiale (IA) per elaborare i dati o fornire funzionalità.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">I terzi vedono e/o hanno accesso alle informazioni ottenute dall'Applicazione?</h2>
+                        <p>L'Applicazione invia dati ai servizi di terze parti elencati di seguito. Alcuni di questi dati, come gli identificatori del dispositivo, l'indirizzo IP e gli eventi di gioco, riguardano il singolo dispositivo e non sono soltanto aggregati o anonimi. Questi servizi sono utilizzati per mostrare annunci (AdMob), elaborare gli acquisti (RevenueCat), capire come viene giocato il gioco (GameAnalytics) e misurare quali annunci portano giocatori (Adjust e Facebook). Non tutte le versioni dell'Applicazione utilizzano tutti questi servizi. Il Fornitore di Servizi può condividere le informazioni con terze parti nei modi descritti nella presente informativa sulla privacy.</p>
+                        <p class="mt-4">Si noti che l'Applicazione utilizza servizi di terze parti che hanno la propria Informativa sulla Privacy sulla gestione dei dati. Di seguito sono riportati i link alle Informative sulla Privacy dei fornitori di servizi di terze parti utilizzati dall'Applicazione:</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Services</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Quali sono i miei diritti di rinuncia (opt-out)?</h2>
+                        <p>È possibile interrompere facilmente ogni raccolta di informazioni da parte dell'Applicazione disinstallandola. È possibile utilizzare i processi di disinstallazione standard disponibili sul proprio dispositivo mobile o tramite il marketplace o la rete delle applicazioni mobili.</p>
+                        <p class="mt-4">Se le impostazioni del dispositivo indicano che ci si trova nello Spazio economico europeo, nel Regno Unito o in Svizzera, l'Applicazione chiede il permesso prima di avviare GameAnalytics, Adjust e Facebook. In caso di rifiuto, non vengono avviati. Per modificare la scelta in seguito, eliminare e reinstallare l'Applicazione. Su iPhone e iPad è inoltre possibile disattivare il tracciamento in qualsiasi momento in Impostazioni &gt; Privacy e sicurezza &gt; Tracciamento.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Politica di conservazione dei dati e gestione delle informazioni</h2>
+                        <p>Il Fornitore di Servizi conserverà i dati forniti dall'utente per tutto il tempo in cui si utilizza l'Applicazione e per un periodo ragionevole successivamente. Le informazioni raccolte automaticamente verranno conservate per un massimo di 24 mesi. Se si desidera che i dati vengano eliminati, contattateci all'indirizzo <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Privacy dei bambini</h2>
+                        <p>Il Fornitore di Servizi non utilizza l'Applicazione per richiedere consapevolmente dati a bambini di età inferiore ai 13 anni o per scopi di marketing nei loro confronti. Nel caso in cui si scopra che un bambino di età inferiore ai 13 anni ha fornito informazioni personali, queste verranno immediatamente eliminate dai server.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Sicurezza</h2>
+                        <p>Ci preoccupiamo di proteggere la riservatezza delle vostre informazioni. Forniamo garanzie fisiche, elettroniche e procedurali per proteggere le informazioni che elaboriamo e conserviamo.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Modifiche</h2>
+                        <p>Questa Informativa sulla Privacy può essere aggiornata di tanto in tanto per qualsiasi motivo. Si consiglia di consultare regolarmente questa Informativa sulla Privacy per eventuali modifiche.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Consenso</h2>
+                        <p>Utilizzando l'Applicazione, l'utente acconsente al trattamento delle proprie informazioni come stabilito nella presente Informativa sulla Privacy.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Contattaci</h2>
+                        <p>In caso di domande, contattateci all'indirizzo <a href="mailto:support@nbgapp.me" class="text-indigo-400 font-medium">support@nbgapp.me</a>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TURKISH CONTENT -->
+            <div id="content-tr" class="hidden">
+                <h1 class="text-4xl font-bold mb-4 text-white">The Boatman's Tale Gizlilik Politikası</h1>
+                <p class="text-zinc-400 mb-10"><strong>Geçerlilik tarihi: 20.12.2026</strong></p>
+
+                <div class="space-y-8 text-zinc-300 leading-relaxed text-lg">
+                    <p>Bu gizlilik politikası, nbg.app (bundan böyle "Hizmet Sağlayıcı" olarak anılacaktır) tarafından
+                        "Freemium" (Ücretsiz-Premium) bir hizmet olarak geliştirilen mobil cihazlara yönelik The
+                        Boatman's Tale uygulaması (bundan böyle "Uygulama" olarak anılacaktır) için geçerlidir. Bu
+                        hizmet "OLDUĞU GİBİ" sunulmaktadır.</p>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Uygulama hangi bilgileri alır ve bunlar nasıl
+                            kullanılır?</h2>
+                        <p>Uygulama, Uygulamayı indirdiğinizde ve kayıt olduğunuzda sağladığınız bilgileri edinir.
+                            Hizmet Sağlayıcıya kayıt olmak zorunlu değildir. Ancak, kayıt olmadığınız sürece Uygulama
+                            tarafından sunulan bazı özelliklerden yararlanamayabileceğinizi unutmayın.</p>
+                        <p class="mt-4">Hizmet Sağlayıcı, sağladığınız bilgileri zaman zaman size önemli bilgiler,
+                            gerekli bildirimler ve pazarlama promosyonları sunmak amacıyla sizinle iletişime geçmek için
+                            de kullanabilir.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Uygulama hangi bilgileri otomatik olarak
+                            toplar?</h2>
+                        <p>Buna ek olarak Uygulama; kullandığınız mobil cihazın türü, mobil cihazınızın benzersiz cihaz
+                            kimliği (ID), mobil cihazınızın IP adresi, mobil işletim sisteminiz, kullandığınız mobil
+                            internet tarayıcılarının türü ve Uygulamayı kullanım şekliniz hakkındaki bilgiler dahil
+                            ancak bunlarla sınırlı olmamak üzere belirli bilgileri otomatik olarak toplayabilir.</p>
+                        <p class="mt-4">Bunlara cihazınızın reklam kimliği (yalnızca izlemeye izin verirseniz), IP adresinizden çıkarılan ülke veya bölge gibi yaklaşık konumunuz, uygulama açılışları ve oturum süresi, başladığınız, tamamladığınız veya kaybettiğiniz bölümler, uygulama içi satın almalar ile çökme ve performans verileri de dahil olabilir.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Uygulama, cihazın kesin ve gerçek zamanlı
+                            konum bilgilerini topluyor mu?</h2>
+                        <p>Bu Uygulama, mobil cihazınızın konumu hakkında kesin bilgi toplamaz.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Uygulama Yapay Zeka (AI) teknolojilerini
+                            kullanıyor mu?</h2>
+                        <p>Uygulama, verilerinizi işlemek veya özellikler sunmak için Yapay Zeka (AI) teknolojilerini
+                            kullanmaz.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Üçüncü taraflar Uygulama tarafından elde
+                            edilen bilgileri görüyor mu ve/veya bunlara erişebiliyor mu?</h2>
+                        <p>Uygulama, aşağıda listelenen üçüncü taraf hizmetlere veri gönderir. Cihaz kimlikleri, IP adresi ve oyun olayları gibi bu verilerin bir kısmı doğrudan sizin cihazınızla ilgilidir; yalnızca toplu veya anonim verilerden oluşmaz. Bu hizmetler reklam göstermek (AdMob), satın almaları işlemek (RevenueCat), oyunun nasıl oynandığını anlamak (GameAnalytics) ve oyuncuları oyuna hangi reklamların getirdiğini ölçmek (Adjust ve Facebook) için kullanılır. Uygulamanın her sürümü bu hizmetlerin tamamını kullanmaz.
+                            Hizmet Sağlayıcı, bilgilerinizi bu gizlilik bildiriminde açıklanan şekillerde üçüncü
+                            taraflarla paylaşabilir.</p>
+                        <p class="mt-4">Lütfen Uygulamanın, verilerin işlenmesi konusunda kendi Gizlilik Politikasına
+                            sahip olan üçüncü taraf hizmetlerden yararlandığını unutmayın. Aşağıda, Uygulama tarafından
+                            kullanılan üçüncü taraf hizmet sağlayıcıların Gizlilik Politikalarına giden bağlantılar yer
+                            almaktadır:</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Google Play Hizmetleri</a></li>
+                            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">AdMob</a></li>
+                            <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">RevenueCat</a></li>
+                            <li><a href="https://www.gameanalytics.com/trust/privacy-notice" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">GameAnalytics</a></li>
+                            <li><a href="https://www.adjust.com/terms/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Adjust</a></li>
+                            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 transition">Facebook (Meta)</a></li>
+                        </ul>
+                        <p class="mt-4">Hizmet Sağlayıcı, Kullanıcı Tarafından Sağlanan ve Otomatik Olarak Toplanan
+                            Bilgileri şu durumlarda açıklayabilir:</p>
+                        <ul class="list-disc pl-6 mt-3 space-y-2 text-zinc-400">
+                            <li>Bir mahkeme celbi veya benzeri bir yasal sürece uymak gibi yasaların gerektirdiği
+                                durumlarda;</li>
+                            <li>Açıklamanın haklarını korumak, sizin veya başkalarının güvenliğini korumak,
+                                dolandırıcılığı araştırmak veya bir hükümet talebine yanıt vermek için gerekli olduğuna
+                                iyi niyetle inandıklarında;</li>
+                            <li>Kendi adlarına çalışan, kendilerine açıkladığımız bilgileri bağımsız olarak kullanmayan
+                                ve bu gizlilik bildiriminde belirtilen kurallara uymayı kabul eden güvenilir hizmet
+                                sağlayıcıları ile.</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Vazgeçme (Opt-out) haklarım nelerdir?</h2>
+                        <p>Uygulamayı kaldırarak, Uygulama tarafından her türlü bilgi toplanmasını kolayca
+                            durdurabilirsiniz. Mobil cihazınızın bir parçası olarak veya mobil uygulama mağazası ya da
+                            ağı üzerinden mevcut olabilecek standart kaldırma işlemlerini kullanabilirsiniz.</p>
+                        <p class="mt-4">Cihaz ayarlarınız Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta veya İsviçre'de olduğunuzu gösteriyorsa Uygulama; GameAnalytics, Adjust ve Facebook'u başlatmadan önce izninizi ister. Reddederseniz bu hizmetler başlatılmaz. Seçiminizi sonradan değiştirmek için Uygulamayı silip yeniden yükleyin. iPhone ve iPad'de izlemeyi istediğiniz zaman Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden de kapatabilirsiniz.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Veri saklama politikası ve bilgilerimi nasıl
+                            yönetebilirim?</h2>
+                        <p>Hizmet Sağlayıcı, Kullanıcı Tarafından Sağlanan verileri Uygulamayı kullandığınız süre
+                            boyunca ve sonrasındaki makul bir süre boyunca saklayacaktır. Hizmet Sağlayıcı, Otomatik
+                            Olarak Toplanan bilgileri 24 aya kadar saklayacak ve sonrasında toplu olarak
+                            depolayabilecektir. Uygulama aracılığıyla sağladığınız Kullanıcı Tarafından Sağlanan
+                            Verilerin silinmesini istiyorsanız, lütfen <a href="mailto:support@nbgapp.me" class="text-indigo-400 hover:text-indigo-300 transition">support@nbgapp.me</a> adresinden iletişime geçin;
+                            makul bir süre içinde yanıt vereceğiz. Kullanıcı Tarafından Sağlanan Verilerin bir kısmının
+                            veya tamamının Uygulamanın düzgün çalışması için gerekli olabileceğini lütfen unutmayın.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Uygulama çocukların gizliliğini nasıl ele
+                            alıyor?</h2>
+                        <p>Hizmet Sağlayıcı, Uygulamayı 13 yaşın altındaki çocuklardan bilerek veri istemek veya onlara
+                            pazarlama yapmak için kullanmaz. Uygulama 13 yaşın altındaki hiç kimseye hitap etmemektedir.
+                            Hizmet Sağlayıcı, 13 yaşın altındaki çocuklardan bilerek kişisel olarak tanımlanabilir
+                            bilgiler toplamaz. Hizmet Sağlayıcının, 13 yaşın altındaki bir çocuğun kişisel bilgi
+                            sağladığını tespit etmesi durumunda, Hizmet Sağlayıcı bunu derhal sunucularından silecektir.
+                            Eğer bir ebeveyn veya vasi iseniz ve çocuğunuzun bize kişisel bilgi sağladığından
+                            haberdarsanız, gerekli işlemleri yapabilmeleri için lütfen Hizmet Sağlayıcı
+                            (<a href="mailto:support@nbgapp.me" class="text-indigo-400 hover:text-indigo-300 transition">support@nbgapp.me</a>) ile iletişime geçin.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Bilgileriniz nasıl güvende tutuluyor?</h2>
+                        <p>Hizmet Sağlayıcı, bilgilerinizin gizliliğini koruma konusunda hassas davranmaktadır.
+                            İşlediğimiz ve sakladığımız bilgileri korumak için fiziksel, elektronik ve prosedürel
+                            önlemler sunuyoruz. Örneğin, bu bilgilere erişimi, Uygulamayı işletmek, geliştirmek veya
+                            iyileştirmek için bu bilgileri bilmesi gereken yetkili çalışanlar ve yüklenicilerle
+                            sınırlandırıyoruz. Lütfen unutmayın ki, işlediğimiz ve sakladığımız bilgiler için makul
+                            güvenlik sağlamaya çalışsak da, hiçbir güvenlik sistemi tüm potansiyel güvenlik ihlallerini
+                            engelleyemez.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Bu Gizlilik Politikasındaki değişikliklerden
+                            nasıl haberdar edileceğim?</h2>
+                        <p>Bu Gizlilik Politikası herhangi bir nedenle zaman zaman güncellenebilir. Hizmet Sağlayıcı, bu
+                            sayfayı yeni Gizlilik Politikası ile güncelleyerek Gizlilik Politikasındaki her türlü
+                            değişikliği size bildirecektir. Herhangi bir değişiklik için bu Gizlilik Politikasını
+                            düzenli olarak incelemeniz önerilir; zira kullanıma devam edilmesi tüm değişikliklerin
+                            onaylandığı anlamına gelir.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Onayınızı nasıl verirsiniz?</h2>
+                        <p>Uygulamayı kullanarak, bilgilerinizin Hizmet Sağlayıcı tarafından şu anda ve bizim
+                            tarafımızdan değiştirildiği şekilde bu Gizlilik Politikasında belirtilen şekilde işlenmesine
+                            onay vermiş olursunuz. "İşleme"; bir bilgisayar/el cihazında çerezlerin kullanılması veya
+                            bilgilerin toplanması, saklanması, silinmesi, kullanılması, birleştirilmesi ve ifşa edilmesi
+                            dahil ancak bunlarla sınırlı olmamak üzere bilgilerin herhangi bir şekilde kullanılması veya
+                            onlara dokunulması anlamına gelir.</p>
+                    </div>
+
+                    <div class="p-6 bg-white/5 border border-white/10 rounded-2xl">
+                        <h2 class="text-2xl font-semibold text-white mb-4">Bize nasıl ulaşabilirsiniz?</h2>
+                        <p>Uygulamayı kullanırken gizlilikle ilgili herhangi bir sorunuz varsa veya uygulamalar hakkında
+                            sorularınız varsa, lütfen Hizmet Sağlayıcı ile <a href="mailto:support@nbgapp.me" class="text-indigo-400 hover:text-indigo-300 transition font-medium">support@nbgapp.me</a>
+                            e-posta adresi üzerinden iletişime geçin.</p>
+                    </div>
+                </div>
+            </div>
+
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/5 bg-black py-12 text-center mt-auto">
+        <div class="max-w-2xl mx-auto px-4">
+            <div class="text-zinc-600 text-sm flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-6">
+                <span>&copy; 2026 NBG App. <span data-i18n="footer_rights">Tüm hakları saklıdır.</span></span>
+                <div class="hidden sm:block h-4 w-px bg-white/10"></div>
+                <div class="flex gap-4">
+                    <a href="https://nbgapp.me/apps.html" class="hover:text-white transition" data-i18n="nav_apps">Uygulamalar</a>
+                    <a href="https://nbgapp.me/index.html" class="hover:text-white transition" data-i18n="nav_home">Ana Sayfa</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Localization Script -->
+    <script>
+        const translations = {
+            tr: { label: "Türkçe", nav_products: "Projelerimiz", nav_contact: "İletişim", btn_buy: "Bize Ulaşın", nav_apps: "Uygulamalar", nav_home: "Ana Sayfa", footer_rights: "Tüm hakları saklıdır." },
+            en: { label: "English", nav_products: "Our Projects", nav_contact: "Contact", btn_buy: "Contact Us", nav_apps: "Applications", nav_home: "Home", footer_rights: "All rights reserved." },
+            fr: { label: "Français", nav_products: "Nos Projets", nav_contact: "Contact", btn_buy: "Contactez-nous", nav_apps: "Applications", nav_home: "Accueil", footer_rights: "Tous droits réservés." },
+            de: { label: "Deutsch", nav_products: "Unsere Projekte", nav_contact: "Kontakt", btn_buy: "Kontaktieren Sie uns", nav_apps: "Anwendungen", nav_home: "Startseite", footer_rights: "Alle Rechte vorbehalten." },
+            es: { label: "Español", nav_products: "Nuestros Proyectos", nav_contact: "Contacto", btn_buy: "Contáctenos", nav_apps: "Aplicaciones", nav_home: "Inicio", footer_rights: "Todos los derechos reservados." },
+            it: { label: "Italiano", nav_products: "I Nostri Progetti", nav_contact: "Contatti", btn_buy: "Contattaci", nav_apps: "Applicazioni", nav_home: "Home", footer_rights: "Tutti i diritti riservati." },
+            pt: { label: "Português (BR)", nav_products: "Nossos Projetos", nav_contact: "Contato", btn_buy: "Contate-nos", nav_apps: "Aplicativos", nav_home: "Início", footer_rights: "Todos los derechos reservados." },
+            ja: { label: "日本語", nav_products: "私たちのプロジェクト", nav_contact: "お問い合わせ", btn_buy: "お問い合わせ", nav_apps: "アプリ", nav_home: "ホーム", footer_rights: "全著作権所有。" },
+            zh: { label: "简体中文", nav_products: "我们的项目", nav_contact: "联系我们", btn_buy: "联系我们", nav_apps: "应用", nav_home: "首页", footer_rights: "版权所有。" },
+            ko: { label: "한국어", nav_products: "우리의 프로젝트", nav_contact: "문의하기", btn_buy: "문의하기", nav_apps: "앱", nav_home: "홈", footer_rights: "모든 권리 보유." },
+            ru: { label: "Русский", nav_products: "Наши проекты", nav_contact: "Контакт", btn_buy: "Связаться с нами", nav_apps: "Приложения", nav_home: "Главная", footer_rights: "Все права защищены." }
+        };
+
+        function setLanguage(lang) {
+            // Update static texts
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                }
+            });
+
+            // Update label in dropdown
+            document.getElementById('current-lang-label').textContent = translations[lang].label;
+
+            // Update main content blocks
+            document.querySelectorAll('article > div[id^="content-"]').forEach(div => {
+                div.classList.add('hidden');
+            });
+            const selectedContent = document.getElementById(`content-${lang}`);
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+            }
+
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const userLang = navigator.language || navigator.userLanguage;
+            const supportedLangs = Object.keys(translations);
+            const initialLang = supportedLangs.find(l => userLang.startsWith(l)) || 'tr';
+            setLanguage(initialLang);
+        });
+    </script>
+</body>
+
+</html>
